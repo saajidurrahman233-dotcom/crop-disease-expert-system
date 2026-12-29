@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/secrets.toml
+
+# Deployment uses dataset_manifest.csv instead of the large image archive.
+Crop Diseases/Crop___Disease/**/*.jpg
+Crop Diseases/Crop___Disease/**/*.JPG
+Crop Diseases/Crop___Disease/**/*.jpeg
+Crop Diseases/Crop___Disease/**/*.JPEG
+Crop Diseases/Crop___Disease/**/*.png
+Crop Diseases/Crop___Disease/**/*.PNG
